@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mustapha | Developer Portfolio</title>
+  <link rel="icon" href="images/Minimalist Hangman and MD Logo Showcase.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#home" class="logo">mustapha</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+    <nav id="nav">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <span class="badge">Available for new projects</span>
+    <h1>Hey! , I am <span class="accent">Mustapha</span></h1>
+    <h2>Developer &middot; Games &amp; AI</h2>
+    <p>I build games and web apps with JavaScript, React, Python and C,
+       and I'm diving deep into AI agents and LLM apps.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn btn-primary">View My Work</a>
+      <a href="#contact" class="btn btn-outline">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="about">
+      <div class="about-text">
+        <h2 class="title">About Me</h2>
+        <p>I'm currently a student at <strong>U.S.T.H.B</strong> ,developer from Jijel, Algeria. I love turning ideas into
+           things people can actually play with or use: browser games, small web
+           apps, and tools powered by AI.</p>
+        <p>My background is in JavaScript, React and Python, and I also enjoy
+           lower-level work like my Hangman game in C with raylib.</p>
+        <p>I'm always curious about science and philosophy, and I'm looking for
+           opportunities to keep learning and building, including studying or
+           working in Europe.</p>
+      </div>
+      <div class="about-photo">
+        <img src="images/profile (1).jpg" alt="Portrait of Mustapha">
+        <a href="https://tacomp.vercel.app/" class="logo-badge" aria-label="TA Company">
+          <img src="images/download.png" alt="TA Company logo" />
+          <span class="status-dot"></span>
+          <span class="logo-tooltip">TA Company · Software Engineering</span>
+        </a>
+      </div>
+    </div>
+
+    <h3 class="title sub">Skills &amp; Technologies</h3>
+    <div class="skills">
+      <div class="card">
+        <h4>Languages</h4>
+        <div class="tags"><span>JavaScript</span><span>Python</span><span>C</span><span>HTML</span><span>CSS</span></div>
+      </div>
+      <div class="card">
+        <h4>Libraries &amp; Tools</h4>
+        <div class="tags"><span>React</span><span>Three.js</span><span>Canvas</span><span>raylib</span><span>Git</span></div>
+      </div>
+      <div class="card">
+        <h4>Focus Areas</h4>
+        <div class="tags"><span>Game Dev</span><span>AI Agents</span><span>LLM Apps</span><span>Web Dev</span></div>
+      </div>
+    </div>
+
+    <h3 class="title sub">Experience</h3>
+    <div class="timeline">
+      <div class="entry">
+        <div class="dot">2026</div>
+        <div class="card">
+          <h4>Self-directed Game &amp; Web Developer</h4>
+          <em>Personal projects</em>
+          <p>Built browser games in React/Canvas and Three.js, plus a Hangman game in C with raylib.</p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="dot">2026</div>
+        <div class="card">
+          <h4>AI / LLM App Development</h4>
+          <em>Learning track</em>
+          <p>Studying AI agent and LLM application development in Python, and building a Jarvis-style assistant.</p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="dot">2026</div>
+        <div class="card">
+          <h4>Founding TA Company</h4>
+          <em>Business track</em>
+          <p>Founding what is soon to be one of the greatest software development companies in algeria first ,maybe the world later </p>
+        </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section projects">
+    <h2 class="title center">My Projects</h2>
+    <p class="lead">A collection of games, web apps and AI experiments I've built.</p>
+
+    <div class="grid">
+      <article class="project">
+        <div class="thumb"><img src="images/Minimalist Hangman Game Poster.png" alt="Hangman game screenshot"></div>
+        <div class="body">
+          <h4>Hangman Game</h4>
+          <p>Two-player Hangman with a difficulty menu, sound effects and a pixel-style look.</p>
+          <div class="tags"><span>C</span><span>raylib</span></div>
+          <div class="actions">
+            <a class="btn btn-primary small" href="https://github.com/mustapha000we/the-hangman-game-project" target="_blank" rel="noopener">View Details</a>
+            <a class="icon-btn" href="https://github.com/mustapha000we/the-hangman-game-project" target="_blank" rel="noopener" title="Code">&lt;/&gt;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        
+        <div class="thumb t2"><img src="images/Shooter Mini-Game_ Desert Frontline.png" alt=""></div>
+        <div class="body">
+          <h4>CS2-Style Tactical Shooter</h4>
+          <p>First-person movement, bot AI, buy menu and round timer, all in the browser.</p>
+          <div class="tags"><span>Three.js</span><span>JavaScript</span></div>
+          <div class="actions">
+            <a class="btn btn-primary small" href="#">View Details</a>
+            <a class="icon-btn" href="#" title="Code">&lt;/&gt;</a>
+            <a class="icon-btn" href="#" title="Live demo">&#8599;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="thumb t3"></div>
+        <div class="body">
+          <h4>Space Collector</h4>
+          <p>A browser-based arcade game where you collect items in space.</p>
+          <div class="tags"><span>React</span><span>Canvas</span></div>
+          <div class="actions">
+            <a class="btn btn-primary small" href="#">View Details</a>
+            <a class="icon-btn" href="#" title="Code">&lt;/&gt;</a>
+            <a class="icon-btn" href="#" title="Live demo">&#8599;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="thumb t4"><img src="images/ALFRED_ Your Local AI Assistant.png" alt=""></div>
+        <div class="body">
+          <h4>Alfred-Style AI Assistant</h4>
+          <p>A personal AI assistant inspired by Jarvis, built around LLMs.</p>
+          <div class="tags"><span>Python</span><span>LLM</span></div>
+          <div class="actions">
+            <a class="btn btn-primary small" href="#">View Details</a>
+            <a class="icon-btn" href="#" title="Code">&lt;/&gt;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="thumb t5"><img src="images/The Library_ Read, Explore, Discover.png" alt=""></div>
+        <div class="body">
+          <h4>Library of Jijel</h4>
+          <p>A website for a local library, built with HTML and CSS.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span></div>
+          <div class="actions">
+            <a class="btn btn-primary small" href="#">View Details</a>
+            <a class="icon-btn" href="#" title="Code">&lt;/&gt;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="thumb t6"><img src="images/Midnight Portfolio Workspace.png" alt=""></div>
+        <div class="body">
+          <h4>This Portfolio</h4>
+          <p>The site you're looking at, written in plain HTML, CSS and JavaScript.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="actions">
+            <a class="btn btn-primary small" href="#">View Details</a>
+            <a class="icon-btn" href="#" title="Code">&lt;/&gt;</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <h2 class="title center">Let's Work Together</h2>
+    <div class="contact-grid">
+      <form id="contactForm" class="card form" novalidate>
+        <h4>Send me a message</h4>
+        <label for="name">Name</label>
+        <input id="name" type="text" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" required></textarea>
+        <button type="submit" class="btn btn-primary full">Send Message</button>
+        <p id="formStatus" class="status" role="status"></p>
+      </form>
+
+      <div class="side">
+        <div class="card big">
+          <p>I'm always open to talking about new opportunities, creative projects
+             or collaborations. If you have a project in mind or just want to
+             chat, I'd love to hear from you.</p>
+          <ul>
+            <li>Web &amp; Game Development</li>
+            <li>AI / LLM Applications</li>
+            <li>Learning &amp; Open-source Projects</li>
+          </ul>
+        </div>
+        <div class="card socials">
+          <h4>My Socials</h4>
+          <div class="social-row">
+            <a href="#" title="GitHub">GH</a>
+            <a href="#" title="LinkedIn">in</a>
+            <a href="#" title="Instagram">IG</a>
+            <a href="#" title="Email">&#9993;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>&copy; <span id="year"></span> Mustapha. Built with HTML, CSS &amp; JavaScript.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
